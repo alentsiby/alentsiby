@@ -14,7 +14,7 @@
 </p>
 
 <h3 align="center">
-  Electronics & Computer Science Engineering Student
+  Electronics & Computer  Engineering Student
 </h3>
 
 <p align="center">
