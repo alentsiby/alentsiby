@@ -148,113 +148,90 @@ Areas of interest include image processing, gaze-based interaction, computer vis
 
 ## Featured Projects
 
-A selection of software, embedded, assistive technology, and hardware projects.
+<p>A selection of software, embedded, assistive technology, and hardware projects.</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### <a href="https://github.com/alentsiby/SmartStove">01. SmartStove Controller</a>
-
-An ESP32-based IoT stove controller integrating physical automation and multiple safety mechanisms.
-
-- Gas leak monitoring
-- Temperature-based flame verification
-- Automatic knob control and ignition
-- Pressure cooker whistle detection
-- OLED and Blynk monitoring
-
-**Tech:** ESP32 · Arduino · Blynk · Sensors · Servo · Motor Driver
-
+      <h3><a href="https://github.com/alentsiby/SmartStove">01. SmartStove Controller</a></h3>
+      <p>An ESP32-based IoT stove controller integrating physical automation and multiple safety mechanisms.</p>
+      <ul>
+        <li>Gas leak monitoring</li>
+        <li>Temperature-based flame verification</li>
+        <li>Automatic knob control and ignition</li>
+        <li>Pressure cooker whistle detection</li>
+        <li>OLED and Blynk monitoring</li>
+      </ul>
+      <p><strong>Tech:</strong> ESP32 · Arduino · Blynk · Sensors · Servo · Motor Driver</p>
     </td>
     <td width="50%" valign="top">
-
-### <a href="https://github.com/alentsiby/BrailleDisplay">02. Refreshable Braille Display</a>
-
-An assistive communication prototype translating digital text into tactile Braille patterns.
-
-- ESP32-based control system
-- Solenoids and shift registers
-- Flutter companion application
-- Bluetooth-based text transmission
-
-**Tech:** ESP32 · Flutter · Embedded Systems · Bluetooth
-
+      <h3><a href="https://github.com/alentsiby/BrailleDisplay">02. Refreshable Braille Display</a></h3>
+      <p>An assistive communication prototype translating digital text into tactile Braille patterns.</p>
+      <ul>
+        <li>ESP32-based control system</li>
+        <li>Solenoids and shift registers</li>
+        <li>Flutter companion application</li>
+        <li>Bluetooth-based text transmission</li>
+      </ul>
+      <p><strong>Tech:</strong> ESP32 · Flutter · Embedded Systems · Bluetooth</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### <a href="https://github.com/alentsiby/portfolio">03. Personal Portfolio Website</a>
-
-A responsive portfolio website designed to present electronics and software projects through an interactive interface.
-
-- Circuit-inspired canvas animation
-- Responsive user interface
-- Interactive terminal-style introduction
-- Hardware and software project showcase
-
-**Tech:** HTML5 · CSS3 · JavaScript · Canvas API
-
+      <h3><a href="https://github.com/alentsiby/portfolio">03. Personal Portfolio Website</a></h3>
+      <p>A responsive portfolio website designed to present electronics and software projects through an interactive interface.</p>
+      <ul>
+        <li>Circuit-inspired canvas animation</li>
+        <li>Responsive user interface</li>
+        <li>Interactive terminal-style introduction</li>
+        <li>Hardware and software project showcase</li>
+      </ul>
+      <p><strong>Tech:</strong> HTML5 · CSS3 · JavaScript · Canvas API</p>
     </td>
     <td width="50%" valign="top">
-
-### 04. Eye-Controlled Environment System
-
-An assistive interaction prototype designed for users with limited mobility.
-
-- Eye tracking using computer vision
-- Gaze detection and action triggering
-- Python-based processing pipeline
-
-**Tech:** Python · OpenCV · MediaPipe
-
-**Repository:** Not publicly linked.
-
+      <h3>04. Eye-Controlled Environment System</h3>
+      <p>An assistive interaction prototype designed for users with limited mobility.</p>
+      <ul>
+        <li>Eye tracking using computer vision</li>
+        <li>Gaze detection and action triggering</li>
+        <li>Python-based processing pipeline</li>
+      </ul>
+      <p><strong>Tech:</strong> Python · OpenCV · MediaPipe</p>
+      <p><em>Repository not publicly linked.</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 05. Live Production Software
-
-A desktop application inspired by live production tools, combining media handling and rendering functionality.
-
-- Media input handling
-- Canvas-based rendering
-- Audio mixing
-- Recording functionality
-
-**Tech:** Electron · React · JavaScript
-
-**Repository:** Not publicly linked.
-
+      <h3>05. Live Production Software</h3>
+      <p>A desktop application inspired by live production tools, combining media handling and rendering functionality.</p>
+      <ul>
+        <li>Media input handling</li>
+        <li>Canvas-based rendering</li>
+        <li>Audio mixing</li>
+        <li>Recording functionality</li>
+      </ul>
+      <p><strong>Tech:</strong> Electron · React · JavaScript</p>
+      <p><em>Repository not publicly linked.</em></p>
     </td>
     <td width="50%" valign="top">
-
-### 06. Sim Racing Rig
-
-A custom racing simulator combining mechanical assembly and Arduino-based control interfaces.
-
-- Mechanical framework design and assembly
-- Steering input capture
-- Paddle and pedal input handling
-- Arduino-based control system
-
-**Tech:** Arduino · Embedded Systems · Mechanical Integration
-
-**Repository:** Not publicly linked.
-
+      <h3>06. Sim Racing Rig</h3>
+      <p>A custom racing simulator combining mechanical assembly and Arduino-based control interfaces.</p>
+      <ul>
+        <li>Mechanical framework design and assembly</li>
+        <li>Steering input capture</li>
+        <li>Paddle and pedal input handling</li>
+        <li>Arduino-based control system</li>
+      </ul>
+      <p><strong>Tech:</strong> Arduino · Embedded Systems · Mechanical Integration</p>
+      <p><em>Repository not publicly linked.</em></p>
     </td>
   </tr>
 </table>
 
 ### Other Hands-on Builds
 
-- **Home Automation Platform:** Developed during my Full-Stack Web Development internship, using PHP, MySQL, Firebase, role-based authentication, and real-time dashboard functionality.
+- **Home Automation Platform:** Developed during my Full-Stack Web Development internship using PHP, MySQL, Firebase, role-based authentication, and real-time dashboard functionality.
 - **Analog Electronics:** Transistor-based VU meter and LM386 audio amplifier.
-
----
 
 <!-- ==================== EXPERIENCE ==================== -->
 
